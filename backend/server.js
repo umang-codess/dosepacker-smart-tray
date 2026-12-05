@@ -5,8 +5,9 @@ import { lookupMedicine } from "./fda.js";
 
 const app = express();
 const PORT = process.env.PORT || 5000;
-// Allow the local Vite frontend, not every website, to call this server.
-app.use(cors({ origin: "http://localhost:5173" }));
+
+// Vercel और local dono ke liye CORS allow karein
+app.use(cors({ origin: process.env.FRONTEND_URL || "*" }));
 
 app.get("/api/medicine", async (req, res) => {
   const name = typeof req.query.name === "string" ? req.query.name.trim() : "";
@@ -23,4 +24,9 @@ app.get("/api/medicine", async (req, res) => {
   }
 });
 
-app.listen(PORT, () => console.log(`API running on http://localhost:${PORT}`));
+// Vercel serverless par app.listen ki zaroorat nahi hoti; sirf local chalate waqt chalega
+if (!process.env.VERCEL) {
+  app.listen(PORT, () => console.log(`API running on http://localhost:${PORT}`));
+}
+
+export default app;
