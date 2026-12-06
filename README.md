@@ -1,6 +1,6 @@
 # DosePacker Smart Tray
 
-A medication-dispensing simulation built with React, TypeScript and Express. Search OpenFDA drug labels, organize fictional patient assignments into daily pouches, check for duplicate generic names and track dispensing status.
+A medication-dispensing simulation built with React, TypeScript and Express. Search OpenFDA drug labels, organize fictional patient assignments into daily pouches, check for duplicate generic names and track dispensing status
 
 **Educational use only.** This application does not connect to dispensing hardware, verify prescriptions or replace clinical review. Use fictional patient names only.
 
