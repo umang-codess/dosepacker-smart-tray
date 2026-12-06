@@ -99,4 +99,4 @@ Only medicine search terms are sent to the backend and OpenFDA. Patient assignme
 
 ## Limitations
 
-Duplicate detection compares normalized generic-name strings, not drug interactions, dose equivalence or clinical suitability. Unknown generic names cannot be checked reliably. Labels may contain missing or incomplete fields; displayed warnings are label text, not prescribing advice. Browser storage can be cleared and is unsuitable for real patient records.
+Duplicate detection compares normalized generic-name strings, not drug interactions, dose equivalence or clinical suitability. Unknown generic names cannot be checked reliably. Labels may contain missing or incomplete fields; displayed warnings are label text, not prescribing advice. Browser storage can be cleared and is unsuitable for real patient records
